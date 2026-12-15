@@ -110,7 +110,7 @@ class _NourHomeState extends State<NourHome> {
 
   static const Map<String, Map<String, String>> words = {
     'ar': {
-      'hello':'مرحباً بكِ 🌷','subtitle':'خطوة صغيرة اليوم، إنجاز كبير غداً.',
+      'hello':'مرحباً بكِ ','subtitle':'خطوة صغيرة اليوم، إنجاز كبير غداً.',
       'today':'تقدم اليوم','habits':'عاداتي','tasks':'قائمة المهام',
       'all':'الكل','faith':'ديني','daily':'يومي','addHabit':'إضافة عادة',
       'addTask':'إضافة مهمة','nameHabit':'اسم العادة','nameTask':'اكتبي المهمة',
@@ -126,7 +126,7 @@ class _NourHomeState extends State<NourHome> {
       'saved':'يتم حفظ بياناتك على هذا الجهاز تلقائياً.',
     },
     'fr': {
-      'hello':'Bonjour 🌷','subtitle':'Un petit pas aujourd’hui, un grand progrès demain.',
+      'hello':'Bonjour ','subtitle':'Un petit pas aujourd’hui, un grand progrès demain.',
       'today':'Progrès du jour','habits':'Mes habitudes','tasks':'Mes tâches',
       'all':'Tout','faith':'Spirituel','daily':'Quotidien','addHabit':'Ajouter',
       'addTask':'Ajouter une tâche','nameHabit':"Nom de l’habitude",'nameTask':'Écrire une tâche',
@@ -142,7 +142,7 @@ class _NourHomeState extends State<NourHome> {
       'saved':'Vos données sont enregistrées sur cet appareil.',
     },
     'en': {
-      'hello':'Welcome 🌷','subtitle':'A small step today, a big achievement tomorrow.',
+      'hello':'Welcome ','subtitle':'A small step today, a big achievement tomorrow.',
       'today':"Today's progress",'habits':'My habits','tasks':'My tasks',
       'all':'All','faith':'Faith','daily':'Daily','addHabit':'Add habit',
       'addTask':'Add task','nameHabit':'Habit name','nameTask':'Write a task',
